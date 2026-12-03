@@ -1,0 +1,115 @@
+{
+  "$schema": "./catalog.schema.json",
+  "schemaVersion": 1,
+  "suiteName": "4DVIZ APPS STORE",
+  "updatedAt": "2026-12-03T13:17:00Z",
+  "launcher": {
+    "latestVersion": "0.1.0",
+    "minRequiredVersion": "0.1.0",
+    "releaseNotes": "Initial 4DViz Apps Store launcher release."
+  },
+  "apps": [
+    {
+      "id": "4dviz-tracker",
+      "name": "4dviz Tracker",
+      "publisher": "4DVIZ",
+      "tagline": "CRM time & activity tracking",
+      "description": "Windows desktop time tracker integrated with 4dviz CRM. Records time against CRM assignments.",
+      "category": "Productivity",
+      "accentColor": "#F59E0B",
+      "accessGroups": ["internal", "clients"],
+      "icon": "4dviz-tracker",
+      "repo": {
+        "owner": "4dvizonline",
+        "name": "4dviz-Time-Tracker"
+      },
+      "packageType": "portable-exe",
+      "executable": "4dviz-tracker-portable-0.2.10.exe",
+      "launchArgs": [],
+      "preservePaths": [],
+      "latestVersion": "0.2.10",
+      "lastUpdated": "2026-11-23",
+      "releases": [
+        {
+          "version": "0.2.10",
+          "publishedAt": "2026-11-23T11:07:22Z",
+          "notes": "4dviz Tracker 0.2.10 — Windows desktop portable build integrated with 4dviz CRM.",
+          "assetName": "4dviz-tracker-portable-0.2.10.exe",
+          "assetId": 782614514,
+          "sha256": "",
+          "sizeBytes": 103554862,
+          "minLauncherVersion": "0.1.0",
+          "packageType": "portable-exe"
+        }
+      ]
+    },
+    {
+      "id": "4dviz-mailops",
+      "name": "MailOps",
+      "publisher": "4DVIZ",
+      "tagline": "Company mail & warm/cold outreach",
+      "description": "Company mail for the 4dviz team — warm and cold outreach with shared mailbox permissions.",
+      "category": "Communication",
+      "accentColor": "#38BDF8",
+      "accessGroups": ["internal", "clients"],
+      "icon": "4dviz-mailops",
+      "repo": {
+        "owner": "4dvizonline",
+        "name": "mailops"
+      },
+      "packageType": "portable-exe",
+      "executable": "MailOps.Setup.1.9.12.exe",
+      "launchArgs": [],
+      "preservePaths": [],
+      "latestVersion": "1.9.12",
+      "lastUpdated": "2026-12-03",
+      "releases": [
+        {
+          "version": "1.9.12",
+          "publishedAt": "2026-12-03T13:03:44Z",
+          "notes": "MailOps Desktop v1.9.12 Windows Installer (NSIS x64). Includes instant optimistic category moves, auto-dismissing toasts, and persistent sign-in sessions across sleep/offline wake/reboots.",
+          "assetName": "MailOps.Setup.1.9.12.exe",
+          "assetId": 827222045,
+          "sha256": "",
+          "sizeBytes": 122184230,
+          "minLauncherVersion": "0.1.0",
+          "packageType": "portable-exe"
+        }
+      ]
+    },
+    {
+      "id": "4dviz-panorama",
+      "name": "Panorama Viewer",
+      "publisher": "4DVIZ",
+      "tagline": "Offline 360° equirectangular viewer",
+      "description": "Single-file offline 360° panorama viewer for Windows. Open or drop JPEG, PNG, and WebP panoramas with thumbnail gallery and fullscreen controls.",
+      "category": "Visualization",
+      "accentColor": "#ED0A29",
+      "accessGroups": ["internal", "clients"],
+      "icon": "4dviz-panorama",
+      "repo": {
+        "owner": "4dvizonline",
+        "name": "Panorama-Viewer"
+      },
+      "packageType": "portable-exe",
+      "executable": "Panorama-portable-1.1.0.exe",
+      "launchArgs": [],
+      "preservePaths": [],
+      "latestVersion": "1.1.0",
+      "lastUpdated": "2026-12-03",
+      "releases": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-03T13:16:54Z",
+          "notes": "Single-file offline 360° equirectangular panorama viewer for Windows (JPEG, PNG, WebP) with thumbnail gallery and 4DVIZ branding.",
+          "assetName": "Panorama-portable-1.1.0.exe",
+          "assetId": 827270585,
+          "sha256": "3ade13656d5f354d6faa63577672432a86dc4743d8ef984ef71fbf72ef8c129c",
+          "sizeBytes": 1029120,
+          "minLauncherVersion": "0.1.0",
+          "packageType": "portable-exe"
+        }
+      ]
+    }
+  ]
+}

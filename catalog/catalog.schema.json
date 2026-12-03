@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://4dviz.local/schemas/catalog.schema.json",
+  "title": "4DViz Apps Store Catalog",
+  "description": "Schema for the central 4DViz Apps Store application registry and release manifests.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "suiteName",
+    "updatedAt",
+    "launcher",
+    "apps"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "suiteName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "launcher": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "latestVersion",
+        "minRequiredVersion",
+        "releaseNotes"
+      ],
+      "properties": {
+        "latestVersion": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+        },
+        "minRequiredVersion": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+        },
+        "releaseNotes": {
+          "type": "string"
+        }
+      }
+    },
+    "apps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/appEntry"
+      }
+    }
+  },
+  "$defs": {
+    "appEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "publisher",
+        "tagline",
+        "description",
+        "category",
+        "accentColor",
+        "accessGroups",
+        "icon",
+        "repo",
+        "executable",
+        "preservePaths",
+        "latestVersion",
+        "lastUpdated",
+        "releases"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tagline": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "accentColor": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "accessGroups": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "icon": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repo": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "owner",
+            "name"
+          ],
+          "properties": {
+            "owner": {
+              "type": "string",
+              "minLength": 1
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "packageType": {
+          "type": "string",
+          "enum": ["portable-zip", "portable-exe"]
+        },
+        "executable": {
+          "type": "string",
+          "minLength": 1
+        },
+        "launchArgs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "preservePaths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "latestVersion": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+        },
+        "lastUpdated": {
+          "type": "string",
+          "format": "date"
+        },
+        "isTemplate": {
+          "type": "boolean"
+        },
+        "releases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/releaseEntry"
+          }
+        }
+      }
+    },
+    "releaseEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "publishedAt",
+        "notes",
+        "assetName",
+        "assetId",
+        "sha256",
+        "sizeBytes",
+        "minLauncherVersion"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "assetName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assetId": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^([0-9a-fA-F]{64})?$"
+        },
+        "sizeBytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "minLauncherVersion": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+        },
+        "packageType": {
+          "type": "string",
+          "enum": ["portable-zip", "portable-exe"]
+        },
+        "downloadUrl": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}
