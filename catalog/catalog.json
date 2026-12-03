@@ -1,127 +1,144 @@
 {
-  "$schema": "./catalog.schema.json",
-  "schemaVersion": 1,
-  "suiteName": "4DVIZ APPS STORE",
-  "updatedAt": "2026-12-03T15:22:28Z",
-  "launcher": {
-    "latestVersion": "0.1.0",
-    "minRequiredVersion": "0.1.0",
-    "releaseNotes": "Initial 4DViz Apps Store launcher release."
-  },
-  "apps": [
-    {
-      "id": "4dviz-tracker",
-      "name": "4dviz Tracker",
-      "publisher": "4DVIZ",
-      "tagline": "CRM time & activity tracking",
-      "description": "Windows desktop time tracker integrated with 4dviz CRM. Records time against CRM assignments.",
-      "category": "Productivity",
-      "accentColor": "#F59E0B",
-      "accessGroups": [
-        "internal",
-        "clients"
-      ],
-      "icon": "4dviz-tracker",
-      "repo": {
-        "owner": "4dvizonline",
-        "name": "4dviz-releases"
-      },
-      "packageType": "portable-exe",
-      "executable": "4dviz-tracker-portable-0.2.10.exe",
-      "launchArgs": [],
-      "preservePaths": [],
-      "latestVersion": "0.2.10",
-      "lastUpdated": "2026-11-23",
-      "releases": [
-        {
-          "version": "0.2.10",
-          "publishedAt": "2026-11-23T11:07:22Z",
-          "notes": "4dviz Tracker 0.2.10 \u2014 Windows desktop portable build integrated with 4dviz CRM.",
-          "assetName": "4dviz-tracker-portable-0.2.10.exe",
-          "assetId": 827757204,
-          "sha256": "b6709e9b3b381b2bb61cf667c3ae0044b885f7e4d6b4814f3a8306be36e1f92d",
-          "sizeBytes": 103554862,
-          "minLauncherVersion": "0.1.0",
-          "packageType": "portable-exe",
-          "downloadUrl": "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-tracker-v0.2.10/4dviz-tracker-portable-0.2.10.exe"
-        }
-      ]
-    },
-    {
-      "id": "4dviz-mailops",
-      "name": "MailOps",
-      "publisher": "4DVIZ",
-      "tagline": "Company mail & warm/cold outreach",
-      "description": "Company mail for the 4dviz team \u2014 warm and cold outreach with shared mailbox permissions.",
-      "category": "Communication",
-      "accentColor": "#38BDF8",
-      "accessGroups": [
-        "internal",
-        "clients"
-      ],
-      "icon": "4dviz-mailops",
-      "repo": {
-        "owner": "4dvizonline",
-        "name": "4dviz-releases"
-      },
-      "packageType": "portable-exe",
-      "executable": "MailOps.Setup.1.9.12.exe",
-      "launchArgs": [],
-      "preservePaths": [],
-      "latestVersion": "1.9.12",
-      "lastUpdated": "2026-12-03",
-      "releases": [
-        {
-          "version": "1.9.12",
-          "publishedAt": "2026-12-03T13:03:44Z",
-          "notes": "MailOps Desktop v1.9.12 Windows Installer (NSIS x64). Includes instant optimistic category moves, auto-dismissing toasts, and persistent sign-in sessions across sleep/offline wake/reboots.",
-          "assetName": "MailOps.Setup.1.9.12.exe",
-          "assetId": 827757658,
-          "sha256": "053b9dd6e75e74fab30722010de568df4faceb3d39fe85a3a80710ca5cd3e9bb",
-          "sizeBytes": 122184230,
-          "minLauncherVersion": "0.1.0",
-          "packageType": "portable-exe",
-          "downloadUrl": "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.12/MailOps.Setup.1.9.12.exe"
-        }
-      ]
-    },
-    {
-      "id": "4dviz-panorama",
-      "name": "Panorama Viewer",
-      "publisher": "4DVIZ",
-      "tagline": "Offline 360\u00b0 equirectangular viewer",
-      "description": "Single-file offline 360\u00b0 panorama viewer for Windows. Open or drop JPEG, PNG, and WebP panoramas with thumbnail gallery and fullscreen controls.",
-      "category": "Visualization",
-      "accentColor": "#ED0A29",
-      "accessGroups": [
-        "internal",
-        "clients"
-      ],
-      "icon": "4dviz-panorama",
-      "repo": {
-        "owner": "4dvizonline",
-        "name": "4dviz-releases"
-      },
-      "packageType": "portable-exe",
-      "executable": "Panorama-portable-1.1.0.exe",
-      "launchArgs": [],
-      "preservePaths": [],
-      "latestVersion": "1.1.0",
-      "lastUpdated": "2026-12-03",
-      "releases": [
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-12-03T13:16:54Z",
-          "notes": "Single-file offline 360\u00b0 equirectangular panorama viewer for Windows (JPEG, PNG, WebP) with thumbnail gallery and 4DVIZ branding.",
-          "assetName": "Panorama-portable-1.1.0.exe",
-          "assetId": 827758214,
-          "sha256": "3ade13656d5f354d6faa63577672432a86dc4743d8ef984ef71fbf72ef8c129c",
-          "sizeBytes": 1029120,
-          "minLauncherVersion": "0.1.0",
-          "packageType": "portable-exe",
-          "downloadUrl": "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-panorama-v1.1.0/Panorama-portable-1.1.0.exe"
-        }
-      ]
-    }
-  ]
+    "$schema":  "./catalog.schema.json",
+    "schemaVersion":  1,
+    "suiteName":  "4DVIZ APPS STORE",
+    "updatedAt":  "2026-12-03T15:46:45Z",
+    "launcher":  {
+                     "latestVersion":  "0.2.0",
+                     "minRequiredVersion":  "0.1.0",
+                     "releaseNotes":  "Standalone WebView fix, built-in Store self-updater, and zero-login public release channel.",
+                     "assetName":  "4DViz-Apps-Store-0.2.0.exe",
+                     "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.2.0/4DViz-Apps-Store-0.2.0.exe",
+                     "sha256":  "886d86234f8caad758da8bfc3076451fb4ee69151b5fe62e73c84401939e494e",
+                     "sizeBytes":  5993472,
+                     "publishedAt":  "2026-12-03T15:46:22Z"
+                 },
+    "apps":  [
+                 {
+                     "id":  "4dviz-tracker",
+                     "name":  "4dviz Tracker",
+                     "publisher":  "4DVIZ",
+                     "tagline":  "CRM time \u0026 activity tracking",
+                     "description":  "Windows desktop time tracker integrated with 4dviz CRM. Records time against CRM assignments.",
+                     "category":  "Productivity",
+                     "accentColor":  "#F59E0B",
+                     "accessGroups":  [
+                                          "internal",
+                                          "clients"
+                                      ],
+                     "icon":  "4dviz-tracker",
+                     "repo":  {
+                                  "owner":  "4dvizonline",
+                                  "name":  "4dviz-releases"
+                              },
+                     "packageType":  "portable-exe",
+                     "executable":  "4dviz-tracker-portable-0.2.10.exe",
+                     "launchArgs":  [
+
+                                    ],
+                     "preservePaths":  [
+
+                                       ],
+                     "latestVersion":  "0.2.10",
+                     "lastUpdated":  "2026-11-23",
+                     "releases":  [
+                                      {
+                                          "version":  "0.2.10",
+                                          "publishedAt":  "2026-11-23T11:07:22Z",
+                                          "notes":  "4dviz Tracker 0.2.10 — Windows desktop portable build integrated with 4dviz CRM.",
+                                          "assetName":  "4dviz-tracker-portable-0.2.10.exe",
+                                          "assetId":  827757204,
+                                          "sha256":  "b6709e9b3b381b2bb61cf667c3ae0044b885f7e4d6b4814f3a8306be36e1f92d",
+                                          "sizeBytes":  103554862,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-tracker-v0.2.10/4dviz-tracker-portable-0.2.10.exe"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "4dviz-mailops",
+                     "name":  "MailOps",
+                     "publisher":  "4DVIZ",
+                     "tagline":  "Company mail \u0026 warm/cold outreach",
+                     "description":  "Company mail for the 4dviz team — warm and cold outreach with shared mailbox permissions.",
+                     "category":  "Communication",
+                     "accentColor":  "#38BDF8",
+                     "accessGroups":  [
+                                          "internal",
+                                          "clients"
+                                      ],
+                     "icon":  "4dviz-mailops",
+                     "repo":  {
+                                  "owner":  "4dvizonline",
+                                  "name":  "4dviz-releases"
+                              },
+                     "packageType":  "portable-exe",
+                     "executable":  "MailOps.Setup.1.9.12.exe",
+                     "launchArgs":  [
+
+                                    ],
+                     "preservePaths":  [
+
+                                       ],
+                     "latestVersion":  "1.9.12",
+                     "lastUpdated":  "2026-12-03",
+                     "releases":  [
+                                      {
+                                          "version":  "1.9.12",
+                                          "publishedAt":  "2026-12-03T13:03:44Z",
+                                          "notes":  "MailOps Desktop v1.9.12 Windows Installer (NSIS x64). Includes instant optimistic category moves, auto-dismissing toasts, and persistent sign-in sessions across sleep/offline wake/reboots.",
+                                          "assetName":  "MailOps.Setup.1.9.12.exe",
+                                          "assetId":  827757658,
+                                          "sha256":  "053b9dd6e75e74fab30722010de568df4faceb3d39fe85a3a80710ca5cd3e9bb",
+                                          "sizeBytes":  122184230,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.12/MailOps.Setup.1.9.12.exe"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "4dviz-panorama",
+                     "name":  "Panorama Viewer",
+                     "publisher":  "4DVIZ",
+                     "tagline":  "Offline 360° equirectangular viewer",
+                     "description":  "Single-file offline 360° panorama viewer for Windows. Open or drop JPEG, PNG, and WebP panoramas with thumbnail gallery and fullscreen controls.",
+                     "category":  "Visualization",
+                     "accentColor":  "#ED0A29",
+                     "accessGroups":  [
+                                          "internal",
+                                          "clients"
+                                      ],
+                     "icon":  "4dviz-panorama",
+                     "repo":  {
+                                  "owner":  "4dvizonline",
+                                  "name":  "4dviz-releases"
+                              },
+                     "packageType":  "portable-exe",
+                     "executable":  "Panorama-portable-1.1.0.exe",
+                     "launchArgs":  [
+
+                                    ],
+                     "preservePaths":  [
+
+                                       ],
+                     "latestVersion":  "1.1.0",
+                     "lastUpdated":  "2026-12-03",
+                     "releases":  [
+                                      {
+                                          "version":  "1.1.0",
+                                          "publishedAt":  "2026-12-03T13:16:54Z",
+                                          "notes":  "Single-file offline 360° equirectangular panorama viewer for Windows (JPEG, PNG, WebP) with thumbnail gallery and 4DVIZ branding.",
+                                          "assetName":  "Panorama-portable-1.1.0.exe",
+                                          "assetId":  827758214,
+                                          "sha256":  "3ade13656d5f354d6faa63577672432a86dc4743d8ef984ef71fbf72ef8c129c",
+                                          "sizeBytes":  1029120,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-panorama-v1.1.0/Panorama-portable-1.1.0.exe"
+                                      }
+                                  ]
+                 }
+             ]
 }
