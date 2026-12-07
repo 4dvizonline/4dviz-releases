@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-03T15:46:45Z",
+    "updatedAt":  "2026-12-07T11:23:42Z",
     "launcher":  {
                      "latestVersion":  "0.2.0",
                      "minRequiredVersion":  "0.1.0",
@@ -32,16 +32,28 @@
                                   "name":  "4dviz-releases"
                               },
                      "packageType":  "portable-exe",
-                     "executable":  "4dviz-tracker-portable-0.2.10.exe",
+                     "executable":  "4dviz-tracker-portable-0.2.11.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "0.2.10",
-                     "lastUpdated":  "2026-11-23",
+                     "latestVersion":  "0.2.11",
+                     "lastUpdated":  "2026-12-07",
                      "releases":  [
+                                      {
+                                          "version":  "0.2.11",
+                                          "publishedAt":  "2026-12-07T11:24:00Z",
+                                          "notes":  "4dviz Tracker 0.2.11 — Fixes manual time request today default, AM/PM overnight guard, and overlap trimming with open sessions.",
+                                          "assetName":  "4dviz-tracker-portable-0.2.11.exe",
+                                          "assetId":  845227772,
+                                          "sha256":  "b4f2588d1bf5e7ea47795c4935fa2e65011f82311090b41db0c907c91dff96fa",
+                                          "sizeBytes":  104382695,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-tracker-v0.2.11/4dviz-tracker-portable-0.2.11.exe"
+                                      },
                                       {
                                           "version":  "0.2.10",
                                           "publishedAt":  "2026-11-23T11:07:22Z",
