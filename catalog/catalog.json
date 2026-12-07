@@ -2,13 +2,14 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-07T11:23:42Z",
+    "updatedAt":  "2026-12-07T15:28:30Z",
     "launcher":  {
                      "latestVersion":  "0.2.0",
                      "minRequiredVersion":  "0.1.0",
                      "releaseNotes":  "Standalone WebView fix, built-in Store self-updater, and zero-login public release channel.",
                      "assetName":  "4DViz-Apps-Store-0.2.0.exe",
                      "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.2.0/4DViz-Apps-Store-0.2.0.exe",
+                     "installerUrl":  null,
                      "sha256":  "886d86234f8caad758da8bfc3076451fb4ee69151b5fe62e73c84401939e494e",
                      "sizeBytes":  5993472,
                      "publishedAt":  "2026-12-03T15:46:22Z"
@@ -31,6 +32,12 @@
                                   "owner":  "4dvizonline",
                                   "name":  "4dviz-releases"
                               },
+                     "sourceRepo":  {
+                                        "owner":  "4dvizonline",
+                                        "name":  "4dviz-Time-Tracker"
+                                    },
+                     "format":  "EXE",
+                     "assetPattern":  "4dviz-tracker-portable-*.exe",
                      "packageType":  "portable-exe",
                      "executable":  "4dviz-tracker-portable-0.2.11.exe",
                      "launchArgs":  [
@@ -45,7 +52,7 @@
                                       {
                                           "version":  "0.2.11",
                                           "publishedAt":  "2026-12-07T11:24:00Z",
-                                          "notes":  "4dviz Tracker 0.2.11 — Fixes manual time request today default, AM/PM overnight guard, and overlap trimming with open sessions.",
+                                          "notes":  "Fixes manual time entry date default, AM/PM overnight guard, and smart overlap handling.",
                                           "assetName":  "4dviz-tracker-portable-0.2.11.exe",
                                           "assetId":  845227772,
                                           "sha256":  "b4f2588d1bf5e7ea47795c4935fa2e65011f82311090b41db0c907c91dff96fa",
@@ -85,17 +92,35 @@
                                   "owner":  "4dvizonline",
                                   "name":  "4dviz-releases"
                               },
+                     "sourceRepo":  {
+                                        "owner":  "4dvizonline",
+                                        "name":  "mailops"
+                                    },
+                     "format":  "EXE",
+                     "assetPattern":  "MailOps.Setup.*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "MailOps.Setup.1.9.12.exe",
+                     "executable":  "MailOps.Setup.1.9.14.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "1.9.12",
-                     "lastUpdated":  "2026-12-03",
+                     "latestVersion":  "1.9.14",
+                     "lastUpdated":  "2026-12-07",
                      "releases":  [
+                                      {
+                                          "version":  "1.9.14",
+                                          "publishedAt":  "2026-12-07T15:28:27Z",
+                                          "notes":  "MailOps Desktop v1.9.14 Windows Installer (NSIS x64). Fixes large inline pasted/dropped images via adaptive compression and higher sanitizer limits, enables native right-click spellcheck suggestions + offline grammar checker, adds Gmail-style step-by-step thread tree collapsing, and introduces daily Primary client follow-up reminders and notifications.",
+                                          "assetName":  "MailOps.Setup.1.9.14.exe",
+                                          "assetId":  846160699,
+                                          "sha256":  "f8bbf05df8c70b72e8ef43db0ed1699ab867fd14993154ec9e7d6b04fb23bcca",
+                                          "sizeBytes":  122190708,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.14/MailOps.Setup.1.9.14.exe"
+                                      },
                                       {
                                           "version":  "1.9.12",
                                           "publishedAt":  "2026-12-03T13:03:44Z",
@@ -127,6 +152,12 @@
                                   "owner":  "4dvizonline",
                                   "name":  "4dviz-releases"
                               },
+                     "sourceRepo":  {
+                                        "owner":  "4dvizonline",
+                                        "name":  "Panorama-Viewer"
+                                    },
+                     "format":  "EXE",
+                     "assetPattern":  "Panorama-portable-*.exe",
                      "packageType":  "portable-exe",
                      "executable":  "Panorama-portable-1.1.0.exe",
                      "launchArgs":  [
@@ -140,8 +171,8 @@
                      "releases":  [
                                       {
                                           "version":  "1.1.0",
-                                          "publishedAt":  "2026-12-03T13:16:54Z",
-                                          "notes":  "Single-file offline 360° equirectangular panorama viewer for Windows (JPEG, PNG, WebP) with thumbnail gallery and 4DVIZ branding.",
+                                          "publishedAt":  "2026-12-03T15:22:27Z",
+                                          "notes":  "Single-file offline 360 degree equirectangular panorama viewer for Windows (JPEG, PNG, WebP) with thumbnail gallery and 4DVIZ branding.",
                                           "assetName":  "Panorama-portable-1.1.0.exe",
                                           "assetId":  827758214,
                                           "sha256":  "3ade13656d5f354d6faa63577672432a86dc4743d8ef984ef71fbf72ef8c129c",
