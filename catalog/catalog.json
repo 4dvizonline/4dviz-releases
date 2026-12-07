@@ -2,17 +2,17 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-07T15:28:30Z",
+    "updatedAt":  "2026-12-07T15:32:58Z",
     "launcher":  {
-                     "latestVersion":  "0.2.0",
+                     "latestVersion":  "0.3.0",
                      "minRequiredVersion":  "0.1.0",
-                     "releaseNotes":  "Standalone WebView fix, built-in Store self-updater, and zero-login public release channel.",
-                     "assetName":  "4DViz-Apps-Store-0.2.0.exe",
-                     "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.2.0/4DViz-Apps-Store-0.2.0.exe",
-                     "installerUrl":  null,
-                     "sha256":  "886d86234f8caad758da8bfc3076451fb4ee69151b5fe62e73c84401939e494e",
-                     "sizeBytes":  5993472,
-                     "publishedAt":  "2026-12-03T15:46:22Z"
+                     "releaseNotes":  "v0.3.0: Public team release sync, Store self-update banner \u0026 auto-update, Windows Toast notifications, and NSIS Setup installer.",
+                     "assetName":  "4DViz-Apps-Store-0.3.0.exe",
+                     "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.3.0/4DViz-Apps-Store-0.3.0.exe",
+                     "installerUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.3.0/4DViz-Apps-Store-Setup-0.3.0.exe",
+                     "sha256":  "ed1211cabefce83e8eb457d4cd662972ab28b5c29e12c2402414a5f11990aebc",
+                     "sizeBytes":  6113792,
+                     "publishedAt":  "2026-12-07T15:32:58Z"
                  },
     "apps":  [
                  {
