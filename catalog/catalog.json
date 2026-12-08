@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-07T15:32:58Z",
+    "updatedAt":  "2026-12-08T14:39:00Z",
     "launcher":  {
                      "latestVersion":  "0.3.0",
                      "minRequiredVersion":  "0.1.0",
@@ -180,6 +180,54 @@
                                           "minLauncherVersion":  "0.1.0",
                                           "packageType":  "portable-exe",
                                           "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-panorama-v1.1.0/Panorama-portable-1.1.0.exe"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "4dviz-dam",
+                     "name":  "4dviz DAM",
+                     "publisher":  "4DVIZ",
+                     "tagline":  "Studio 3D \u0026 PBR Digital Asset Manager",
+                     "description":  "High-speed LAN \u0026 Windows Shared Folder Digital Asset Manager for 3ds Max (2006-2026+), V-Ray/Corona, interactive 3D/HDRI/IES/PBR previews, external texture relinking, and PC role permissions.",
+                     "category":  "Visualization",
+                     "accentColor":  "#8B5CF6",
+                     "accessGroups":  [
+                                          "internal",
+                                          "clients"
+                                      ],
+                     "icon":  "4dviz-dam",
+                     "repo":  {
+                                  "owner":  "4dvizonline",
+                                  "name":  "4dviz-releases"
+                              },
+                     "sourceRepo":  {
+                                        "owner":  "4dvizonline",
+                                        "name":  "4dviz-DAM"
+                                    },
+                     "format":  "EXE",
+                     "assetPattern":  "4dviz-dam-portable-*.exe",
+                     "packageType":  "portable-exe",
+                     "executable":  "4dviz-dam-portable-0.3.0.exe",
+                     "launchArgs":  [
+
+                                    ],
+                     "preservePaths":  [
+
+                                       ],
+                     "latestVersion":  "0.3.0",
+                     "lastUpdated":  "2026-12-08",
+                     "releases":  [
+                                      {
+                                          "version":  "0.3.0",
+                                          "publishedAt":  "2026-12-08T14:38:59Z",
+                                          "notes":  "4dviz DAM v0.3.0 — 3ds Max 2006-2026+ version detection \u0026 filter, External Files \u0026 Texture Relinker modal, PC-based Admin/Artist/Viewer \u0026 Host permissions, and 4DViz Apps Store auto-update support.",
+                                          "assetName":  "4dviz-dam-portable-0.3.0.exe",
+                                          "assetId":  850857752,
+                                          "sha256":  "9f621dc9dc9199cb508c0d30d1ecac2d2a33485abbe9ed961be0331ae2e99a40",
+                                          "sizeBytes":  32132096,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-dam-v0.3.0/4dviz-dam-portable-0.3.0.exe"
                                       }
                                   ]
                  }
