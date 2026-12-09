@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-09T09:42:36Z",
+    "updatedAt":  "2026-12-09T17:37:08Z",
     "launcher":  {
                      "latestVersion":  "0.3.0",
                      "minRequiredVersion":  "0.1.0",
@@ -111,16 +111,28 @@
                      "format":  "EXE",
                      "assetPattern":  "MailOps.Setup.*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "MailOps.Setup.1.9.14.exe",
+                     "executable":  "MailOps.Setup.1.9.15.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "1.9.14",
-                     "lastUpdated":  "2026-12-07",
+                     "latestVersion":  "1.9.15",
+                     "lastUpdated":  "2026-12-09",
                      "releases":  [
+                                      {
+                                          "version":  "1.9.15",
+                                          "publishedAt":  "2026-12-09T17:37:30Z",
+                                          "notes":  "inbox mail showing fix",
+                                          "assetName":  "MailOps.Setup.1.9.15.exe",
+                                          "assetId":  856484065,
+                                          "sha256":  "cafb85b84624d8cba667e6a79dd5ceae2eadb28526815b031dc27f46398c7c38",
+                                          "sizeBytes":  122191905,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.15/MailOps.Setup.1.9.15.exe"
+                                      },
                                       {
                                           "version":  "1.9.14",
                                           "publishedAt":  "2026-12-07T15:28:27Z",
