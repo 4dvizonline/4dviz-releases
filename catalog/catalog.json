@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-09T07:30:40Z",
+    "updatedAt":  "2026-12-09T09:42:36Z",
     "launcher":  {
                      "latestVersion":  "0.3.0",
                      "minRequiredVersion":  "0.1.0",
@@ -39,16 +39,28 @@
                      "format":  "EXE",
                      "assetPattern":  "4dviz-tracker-portable-*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "4dviz-tracker-portable-0.2.11.exe",
+                     "executable":  "4dviz-tracker-portable-0.2.12.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "0.2.11",
-                     "lastUpdated":  "2026-12-07",
+                     "latestVersion":  "0.2.12",
+                     "lastUpdated":  "2026-12-09",
                      "releases":  [
+                                      {
+                                          "version":  "0.2.12",
+                                          "publishedAt":  "2026-12-09T09:44:09Z",
+                                          "notes":  "Taskbar green dot update",
+                                          "assetName":  "4dviz-tracker-portable-0.2.12.exe",
+                                          "assetId":  854710744,
+                                          "sha256":  "ba6d684565de48b2f4cb248293b2578d013980935f84a638176d6e903ccae447",
+                                          "sizeBytes":  104502330,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-tracker-v0.2.12/4dviz-tracker-portable-0.2.12.exe"
+                                      },
                                       {
                                           "version":  "0.2.11",
                                           "publishedAt":  "2026-12-07T11:24:00Z",
