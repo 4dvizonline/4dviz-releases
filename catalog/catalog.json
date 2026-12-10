@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-09T17:37:08Z",
+    "updatedAt":  "2026-12-10T09:23:22Z",
     "launcher":  {
                      "latestVersion":  "0.3.0",
                      "minRequiredVersion":  "0.1.0",
@@ -111,16 +111,28 @@
                      "format":  "EXE",
                      "assetPattern":  "MailOps.Setup.*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "MailOps.Setup.1.9.15.exe",
+                     "executable":  "MailOps.Setup.1.9.16.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "1.9.15",
-                     "lastUpdated":  "2026-12-09",
+                     "latestVersion":  "1.9.16",
+                     "lastUpdated":  "2026-12-10",
                      "releases":  [
+                                      {
+                                          "version":  "1.9.16",
+                                          "publishedAt":  "2026-12-10T09:24:13Z",
+                                          "notes":  "Fix thread tree iframe crash, sync version, and add realtime change push with hover body prefetch",
+                                          "assetName":  "MailOps.Setup.1.9.16.exe",
+                                          "assetId":  859603268,
+                                          "sha256":  "9c35016ba2e6b61c937916457372e9295c384576ad5e2c410f5978265b99f526",
+                                          "sizeBytes":  122197731,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.16/MailOps.Setup.1.9.16.exe"
+                                      },
                                       {
                                           "version":  "1.9.15",
                                           "publishedAt":  "2026-12-09T17:37:30Z",
