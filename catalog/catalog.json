@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-10T09:23:22Z",
+    "updatedAt":  "2026-12-14T19:39:10Z",
     "launcher":  {
                      "latestVersion":  "0.3.0",
                      "minRequiredVersion":  "0.1.0",
@@ -111,16 +111,28 @@
                      "format":  "EXE",
                      "assetPattern":  "MailOps.Setup.*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "MailOps.Setup.1.9.16.exe",
+                     "executable":  "MailOps.Setup.1.9.17.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "1.9.16",
-                     "lastUpdated":  "2026-12-10",
+                     "latestVersion":  "1.9.17",
+                     "lastUpdated":  "2026-12-14",
                      "releases":  [
+                                      {
+                                          "version":  "1.9.17",
+                                          "publishedAt":  "2026-12-14T19:39:35Z",
+                                          "notes":  "Fix cc, bcc like TB, Remove duplicate mail header, multiple clients contacts, etc",
+                                          "assetName":  "MailOps.Setup.1.9.17.exe",
+                                          "assetId":  881402824,
+                                          "sha256":  "43f35ba0fe06860a910efa9c5a973612d25c66f028d71f29d3662942511704e1",
+                                          "sizeBytes":  122205097,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.17/MailOps.Setup.1.9.17.exe"
+                                      },
                                       {
                                           "version":  "1.9.16",
                                           "publishedAt":  "2026-12-10T09:24:13Z",
