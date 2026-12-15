@@ -2,17 +2,17 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-14T20:10:21Z",
+    "updatedAt":  "2026-12-15T18:51:13Z",
     "launcher":  {
-                     "latestVersion":  "0.3.0",
+                     "latestVersion":  "0.3.1",
                      "minRequiredVersion":  "0.1.0",
-                     "releaseNotes":  "v0.3.0: Public team release sync, Store self-update banner \u0026 auto-update, Windows Toast notifications, and NSIS Setup installer.",
-                     "assetName":  "4DViz-Apps-Store-0.3.0.exe",
-                     "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.3.0/4DViz-Apps-Store-0.3.0.exe",
-                     "installerUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.3.0/4DViz-Apps-Store-Setup-0.3.0.exe",
-                     "sha256":  "ed1211cabefce83e8eb457d4cd662972ab28b5c29e12c2402414a5f11990aebc",
-                     "sizeBytes":  6113792,
-                     "publishedAt":  "2026-12-07T15:32:58Z"
+                     "releaseNotes":  "Upgrade apps in place with legacy NSIS cleanup, unified Start Menu/Uninstall entries, and updated 4dviz DAM logo",
+                     "assetName":  "4DViz-Apps-Store-0.3.1.exe",
+                     "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.3.1/4DViz-Apps-Store-0.3.1.exe",
+                     "installerUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/launcher-v0.3.1/4DViz-Apps-Store-Setup-0.3.1.exe",
+                     "sha256":  "b72aee9b414aa72e3e033a910bb5ec1a7eae45c9b0267167a043d8a85bd11c9a",
+                     "sizeBytes":  6524416,
+                     "publishedAt":  "2026-12-15T18:51:14Z"
                  },
     "apps":  [
                  {
