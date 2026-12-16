@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-15T18:51:13Z",
+    "updatedAt":  "2026-12-16T07:47:11Z",
     "launcher":  {
                      "latestVersion":  "0.3.1",
                      "minRequiredVersion":  "0.1.0",
@@ -39,16 +39,28 @@
                      "format":  "EXE",
                      "assetPattern":  "4dviz-tracker-portable-*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "4dviz-tracker-portable-0.2.12.exe",
+                     "executable":  "4dviz-tracker-portable-0.2.13.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "0.2.12",
-                     "lastUpdated":  "2026-12-09",
+                     "latestVersion":  "0.2.13",
+                     "lastUpdated":  "2026-12-16",
                      "releases":  [
+                                      {
+                                          "version":  "0.2.13",
+                                          "publishedAt":  "2026-12-16T07:47:29Z",
+                                          "notes":  "Fix lock/break tracking pause, crash recovery gap, and Windows auto-start self-heal",
+                                          "assetName":  "4dviz-tracker-portable-0.2.13.exe",
+                                          "assetId":  889310982,
+                                          "sha256":  "fe34001c1c730491157f0d97301d472276dd2046bc05942bec24dad55c3f182c",
+                                          "sizeBytes":  104508608,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-tracker-v0.2.13/4dviz-tracker-portable-0.2.13.exe"
+                                      },
                                       {
                                           "version":  "0.2.12",
                                           "publishedAt":  "2026-12-09T09:44:09Z",
