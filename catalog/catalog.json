@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-21T15:17:27Z",
+    "updatedAt":  "2026-12-21T15:51:17Z",
     "launcher":  {
                      "latestVersion":  "0.3.1",
                      "minRequiredVersion":  "0.1.0",
@@ -361,7 +361,8 @@
                                           "packageType":  "portable-exe",
                                           "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-3d-viewer-v1.2.0/4dviz-3d-viewer-portable-1.2.0.exe"
                                       }
-                                  ]
+                                  ],
+                     "iconUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-3d-viewer-v1.2.0/4dviz-3d-viewer-logo.png"
                  }
              ]
 }
