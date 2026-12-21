@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-16T07:47:11Z",
+    "updatedAt":  "2026-12-21T15:17:27Z",
     "launcher":  {
                      "latestVersion":  "0.3.1",
                      "minRequiredVersion":  "0.1.0",
@@ -312,6 +312,54 @@
                                           "minLauncherVersion":  "0.1.0",
                                           "packageType":  "portable-exe",
                                           "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-dam-v0.3.0/4dviz-dam-portable-0.3.0.exe"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "4dviz-3d-viewer",
+                     "name":  "4DViz 3D Viewer",
+                     "publisher":  "4DVIZ",
+                     "tagline":  "Universal 60+ Format 3D, CAD \u0026 BIM Viewer",
+                     "description":  "Interactive offline \u0026 online 3D, CAD, BIM, point-cloud, Gaussian splat, and archive viewer supporting GLB/GLTF (Draco/Meshopt/KTX2), OBJ+MTL, FBX, STEP, IGES, IFC, DWG, DXF, USDZ, Blender, X3D, STL, 3MF, VOX, VTK, BVH, G-code, SPLAT, and ZIP/7Z/RAR.",
+                     "category":  "Visualization",
+                     "accentColor":  "#ED0A29",
+                     "accessGroups":  [
+                                          "internal",
+                                          "clients"
+                                      ],
+                     "icon":  "4dviz-3d-viewer",
+                     "repo":  {
+                                  "owner":  "4dvizonline",
+                                  "name":  "4dviz-releases"
+                              },
+                     "sourceRepo":  {
+                                        "owner":  "alamin-4dviz",
+                                        "name":  "3d-viewer"
+                                    },
+                     "format":  "EXE",
+                     "assetPattern":  "4dviz-3d-viewer-portable-*.exe",
+                     "packageType":  "portable-exe",
+                     "executable":  "4dviz-3d-viewer-portable-1.2.0.exe",
+                     "launchArgs":  [
+
+                                    ],
+                     "preservePaths":  [
+
+                                       ],
+                     "latestVersion":  "1.2.0",
+                     "lastUpdated":  "2026-12-21",
+                     "releases":  [
+                                      {
+                                          "version":  "1.2.0",
+                                          "publishedAt":  "2026-12-21T15:17:25Z",
+                                          "notes":  "4DViz 3D Viewer v1.2.0 — Rust/Tauri v2 Windows build (portable .exe, NSIS Setup .exe, WiX .msi), updated 4DViz 3D Viewer logo, 60+ offline 3D/CAD/BIM/archive formats (Draco, Meshopt, KTX2, STEP, IGES, IFC, DWG, DXF, USDZ, Blender, X3D, VOX, VTK, BVH, G-code, SPLAT, ZIP/7Z/RAR), Option A dynamic real-scale camera, animation player, and performance guardrails.",
+                                          "assetName":  "4dviz-3d-viewer-portable-1.2.0.exe",
+                                          "assetId":  916465141,
+                                          "sha256":  "870b7a31aec21693b3af402935b68de718fa21007880a69634b29b3e0006d8a3",
+                                          "sizeBytes":  16539648,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-3d-viewer-v1.2.0/4dviz-3d-viewer-portable-1.2.0.exe"
                                       }
                                   ]
                  }
