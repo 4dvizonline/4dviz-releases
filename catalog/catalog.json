@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-21T15:56:31Z",
+    "updatedAt":  "2026-12-22T16:14:01Z",
     "launcher":  {
                      "latestVersion":  "0.3.2",
                      "minRequiredVersion":  "0.1.0",
@@ -88,7 +88,7 @@
                                       {
                                           "version":  "0.2.10",
                                           "publishedAt":  "2026-11-23T11:07:22Z",
-                                          "notes":  "4dviz Tracker 0.2.10 — Windows desktop portable build integrated with 4dviz CRM.",
+                                          "notes":  "4dviz Tracker 0.2.10 ΓÇö Windows desktop portable build integrated with 4dviz CRM.",
                                           "assetName":  "4dviz-tracker-portable-0.2.10.exe",
                                           "assetId":  827757204,
                                           "sha256":  "b6709e9b3b381b2bb61cf667c3ae0044b885f7e4d6b4814f3a8306be36e1f92d",
@@ -104,7 +104,7 @@
                      "name":  "MailOps",
                      "publisher":  "4DVIZ",
                      "tagline":  "Company mail \u0026 warm/cold outreach",
-                     "description":  "Company mail for the 4dviz team — warm and cold outreach with shared mailbox permissions.",
+                     "description":  "Company mail for the 4dviz team ΓÇö warm and cold outreach with shared mailbox permissions.",
                      "category":  "Communication",
                      "accentColor":  "#38BDF8",
                      "accessGroups":  [
@@ -123,16 +123,28 @@
                      "format":  "EXE",
                      "assetPattern":  "MailOps.Setup.*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "MailOps.Setup.1.9.18.exe",
+                     "executable":  "MailOps.Setup.1.9.19.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "1.9.18",
-                     "lastUpdated":  "2026-12-14",
+                     "latestVersion":  "1.9.19",
+                     "lastUpdated":  "2026-12-22",
                      "releases":  [
+                                      {
+                                          "version":  "1.9.19",
+                                          "publishedAt":  "2026-12-22T16:14:20Z",
+                                          "notes":  "Fix sent inline image display and attachment metadata persistence, self-heal outbound emails from IMAP Sent, and add worker part store \u0026 Sent sync",
+                                          "assetName":  "MailOps.Setup.1.9.19.exe",
+                                          "assetId":  922591173,
+                                          "sha256":  "4f50903dda095979ceea1e7110aabf169b7291a79ab169b52211802c47834c25",
+                                          "sizeBytes":  122206085,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.19/MailOps.Setup.1.9.19.exe"
+                                      },
                                       {
                                           "version":  "1.9.18",
                                           "publishedAt":  "2026-12-14T20:11:17Z",
@@ -211,8 +223,8 @@
                      "id":  "4dviz-panorama",
                      "name":  "Panorama Viewer",
                      "publisher":  "4DVIZ",
-                     "tagline":  "Offline 360° equirectangular viewer",
-                     "description":  "Single-file offline 360° panorama viewer for Windows. Open or drop JPEG, PNG, and WebP panoramas with thumbnail gallery and fullscreen controls.",
+                     "tagline":  "Offline 360┬░ equirectangular viewer",
+                     "description":  "Single-file offline 360┬░ panorama viewer for Windows. Open or drop JPEG, PNG, and WebP panoramas with thumbnail gallery and fullscreen controls.",
                      "category":  "Visualization",
                      "accentColor":  "#ED0A29",
                      "accessGroups":  [
@@ -292,7 +304,7 @@
                                       {
                                           "version":  "0.3.1",
                                           "publishedAt":  "2026-12-09T07:30:39Z",
-                                          "notes":  "4dviz DAM v0.3.1 — New 3D Hex-Cube brand logo, refined Deep Ember (#D9483F) Studio UI theme with border-only active cards and neutral-track sliders, plus 3ds Max (2006-2026+) \u0026 V-Ray/Corona integration.",
+                                          "notes":  "4dviz DAM v0.3.1 ΓÇö New 3D Hex-Cube brand logo, refined Deep Ember (#D9483F) Studio UI theme with border-only active cards and neutral-track sliders, plus 3ds Max (2006-2026+) \u0026 V-Ray/Corona integration.",
                                           "assetName":  "4dviz-dam-portable-0.3.1.exe",
                                           "assetId":  854269947,
                                           "sha256":  "52d01d3de19f417ae8c7e35e4b905c126902f4072dd5c1b196ba9d23376f2f0c",
@@ -304,7 +316,7 @@
                                       {
                                           "version":  "0.3.0",
                                           "publishedAt":  "2026-12-08T14:38:59Z",
-                                          "notes":  "4dviz DAM v0.3.0 — 3ds Max 2006-2026+ version detection \u0026 filter, External Files \u0026 Texture Relinker modal, PC-based Admin/Artist/Viewer \u0026 Host permissions, and 4DViz Apps Store auto-update support.",
+                                          "notes":  "4dviz DAM v0.3.0 ΓÇö 3ds Max 2006-2026+ version detection \u0026 filter, External Files \u0026 Texture Relinker modal, PC-based Admin/Artist/Viewer \u0026 Host permissions, and 4DViz Apps Store auto-update support.",
                                           "assetName":  "4dviz-dam-portable-0.3.0.exe",
                                           "assetId":  850857752,
                                           "sha256":  "9f621dc9dc9199cb508c0d30d1ecac2d2a33485abbe9ed961be0331ae2e99a40",
@@ -352,7 +364,7 @@
                                       {
                                           "version":  "1.2.0",
                                           "publishedAt":  "2026-12-21T15:17:25Z",
-                                          "notes":  "4DViz 3D Viewer v1.2.0 — Rust/Tauri v2 Windows build (portable .exe, NSIS Setup .exe, WiX .msi), updated 4DViz 3D Viewer logo, 60+ offline 3D/CAD/BIM/archive formats (Draco, Meshopt, KTX2, STEP, IGES, IFC, DWG, DXF, USDZ, Blender, X3D, VOX, VTK, BVH, G-code, SPLAT, ZIP/7Z/RAR), Option A dynamic real-scale camera, animation player, and performance guardrails.",
+                                          "notes":  "4DViz 3D Viewer v1.2.0 ΓÇö Rust/Tauri v2 Windows build (portable .exe, NSIS Setup .exe, WiX .msi), updated 4DViz 3D Viewer logo, 60+ offline 3D/CAD/BIM/archive formats (Draco, Meshopt, KTX2, STEP, IGES, IFC, DWG, DXF, USDZ, Blender, X3D, VOX, VTK, BVH, G-code, SPLAT, ZIP/7Z/RAR), Option A dynamic real-scale camera, animation player, and performance guardrails.",
                                           "assetName":  "4dviz-3d-viewer-portable-1.2.0.exe",
                                           "assetId":  916465141,
                                           "sha256":  "870b7a31aec21693b3af402935b68de718fa21007880a69634b29b3e0006d8a3",
