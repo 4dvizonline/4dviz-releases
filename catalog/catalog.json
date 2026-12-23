@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-23T11:52:01Z",
+    "updatedAt":  "2026-12-23T16:25:27Z",
     "launcher":  {
                      "latestVersion":  "0.3.2",
                      "minRequiredVersion":  "0.1.0",
@@ -123,16 +123,28 @@
                      "format":  "EXE",
                      "assetPattern":  "MailOps.Setup.*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "MailOps.Setup.1.9.20.exe",
+                     "executable":  "MailOps.Setup.1.9.21.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "1.9.20",
+                     "latestVersion":  "1.9.21",
                      "lastUpdated":  "2026-12-23",
                      "releases":  [
+                                      {
+                                          "version":  "1.9.21",
+                                          "publishedAt":  "2026-12-23T16:28:03Z",
+                                          "notes":  "Prevent orphaned drafts from blocking Reply during background sync/body loads, canonicalize merged thread IDs, and auto-recover stale draft locks in the desktop client.",
+                                          "assetName":  "MailOps.Setup.1.9.21.exe",
+                                          "assetId":  929098497,
+                                          "sha256":  "0e35c643f44d6ebf8434d5ba12573c9d5287ad423d16d826ecb5ef0d6b191cdf",
+                                          "sizeBytes":  122206686,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.21/MailOps.Setup.1.9.21.exe"
+                                      },
                                       {
                                           "version":  "1.9.20",
                                           "publishedAt":  "2026-12-23T11:52:20Z",
