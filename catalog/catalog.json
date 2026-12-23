@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-22T16:14:01Z",
+    "updatedAt":  "2026-12-23T11:52:01Z",
     "launcher":  {
                      "latestVersion":  "0.3.2",
                      "minRequiredVersion":  "0.1.0",
@@ -123,16 +123,28 @@
                      "format":  "EXE",
                      "assetPattern":  "MailOps.Setup.*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "MailOps.Setup.1.9.19.exe",
+                     "executable":  "MailOps.Setup.1.9.20.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "1.9.19",
-                     "lastUpdated":  "2026-12-22",
+                     "latestVersion":  "1.9.20",
+                     "lastUpdated":  "2026-12-23",
                      "releases":  [
+                                      {
+                                          "version":  "1.9.20",
+                                          "publishedAt":  "2026-12-23T11:52:20Z",
+                                          "notes":  "Fix clock-skew \u0027Scheduled time must be in the future\u0027 error on Send now and keep Discard draft available for approved/failed drafts with inline confirmation.",
+                                          "assetName":  "MailOps.Setup.1.9.20.exe",
+                                          "assetId":  927738076,
+                                          "sha256":  "ab5f00f594b88d6780a8ada43ca0d2854255d5b98b8c2843423b673cf38af4a7",
+                                          "sizeBytes":  122206458,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.9.20/MailOps.Setup.1.9.20.exe"
+                                      },
                                       {
                                           "version":  "1.9.19",
                                           "publishedAt":  "2026-12-22T16:14:20Z",
