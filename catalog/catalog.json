@@ -2,7 +2,7 @@
     "$schema":  "./catalog.schema.json",
     "schemaVersion":  1,
     "suiteName":  "4DVIZ APPS STORE",
-    "updatedAt":  "2026-12-23T16:25:27Z",
+    "updatedAt":  "2026-12-24T15:12:51Z",
     "launcher":  {
                      "latestVersion":  "0.3.2",
                      "minRequiredVersion":  "0.1.0",
@@ -123,16 +123,28 @@
                      "format":  "EXE",
                      "assetPattern":  "MailOps.Setup.*.exe",
                      "packageType":  "portable-exe",
-                     "executable":  "MailOps.Setup.1.9.21.exe",
+                     "executable":  "MailOps.Setup.1.2.0.exe",
                      "launchArgs":  [
 
                                     ],
                      "preservePaths":  [
 
                                        ],
-                     "latestVersion":  "1.9.21",
-                     "lastUpdated":  "2026-12-23",
+                     "latestVersion":  "1.2.0",
+                     "lastUpdated":  "2026-12-24",
                      "releases":  [
+                                      {
+                                          "version":  "1.2.0",
+                                          "publishedAt":  "2026-12-24T15:13:29Z",
+                                          "notes":  "Drug and drop attachment, fixing reply without ai assistance.",
+                                          "assetName":  "MailOps.Setup.1.2.0.exe",
+                                          "assetId":  935182048,
+                                          "sha256":  "71cc3b2cbbf2e4f4fd22a88f901f079b3055e35064387b37024b469768edb47c",
+                                          "sizeBytes":  122210646,
+                                          "minLauncherVersion":  "0.1.0",
+                                          "packageType":  "portable-exe",
+                                          "downloadUrl":  "https://github.com/4dvizonline/4dviz-releases/releases/download/4dviz-mailops-v1.2.0/MailOps.Setup.1.2.0.exe"
+                                      },
                                       {
                                           "version":  "1.9.21",
                                           "publishedAt":  "2026-12-23T16:28:03Z",
